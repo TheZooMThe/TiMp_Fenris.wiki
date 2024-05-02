@@ -12,7 +12,8 @@
 
 ## Документация
 ### Диаграмма классов (сервер + клиент)
-![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/d0d0269b-86ac-478b-801d-c258ba602b6e)
+![Диаграмма классов](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/e836f5cb-ce31-4afa-8c35-a59dc7acdaab)
+
 
 ### Docker
 ...
