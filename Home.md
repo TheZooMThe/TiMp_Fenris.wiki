@@ -11,14 +11,14 @@
 [Крот](https://github.com/Azzazzeell)
 
 ## Документация
-### Диаграмма классов для сервера
-...
-### Диаграмма классов для клиента
-...
+### Диаграмма классов (сервер + клиент)
+![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/d0d0269b-86ac-478b-801d-c258ba602b6e)
+
 ### Docker
 ...
 ### UseCase
-...
+![vKW2T8hlH3I](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/cc6ac59e-6fb8-45f2-ab40-87a90a6ca068)
+
 ### Методологии тестирования
 ...
 ### Спецификации и требования
