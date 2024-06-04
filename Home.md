@@ -19,7 +19,7 @@
 ### UseCase
 ![1H0GMasWd00](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/3467460e-07f2-4eb1-8fed-07f1674773f5)
 
-### Методологии тестирования
+### Дефект тесты
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/8b534528-9a70-459f-ba29-a96a8eea6722)
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/355e5f80-0027-43e3-94ee-e98957e3b7ca)
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/99da3bb2-abca-4214-93b4-d0e0fe092659)
