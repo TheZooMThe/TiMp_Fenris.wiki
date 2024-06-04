@@ -12,8 +12,7 @@
 
 ## Документация
 ### Диаграмма классов (сервер + клиент)
-![Диаграмма классов](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/e836f5cb-ce31-4afa-8c35-a59dc7acdaab)
-
+![Диаграмма классов drawio](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/7403b775-a9e9-47c4-9cb0-6e6d08fcb438)
 
 ### Docker
 ...
