@@ -30,7 +30,7 @@ Testcase Чердаков:
 
 Testcase Зелинка:
 
-![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/835c651b-6204-4377-813a-a519e91eefd5)
+![Uvk6w3HdqeM](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/7bfb3617-559a-4d8d-8322-76ae467252c9)
 
 Testcase Нерсисян:
 
