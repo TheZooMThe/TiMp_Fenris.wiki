@@ -23,6 +23,8 @@
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/8b534528-9a70-459f-ba29-a96a8eea6722)
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/355e5f80-0027-43e3-94ee-e98957e3b7ca)
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/99da3bb2-abca-4214-93b4-d0e0fe092659)
+![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/5d8daf37-d15c-48f4-9ed3-2374278ba465)
+
 
 Testcase Чердаков:
 
@@ -35,6 +37,10 @@ Testcase Зелинка:
 Testcase Нерсисян:
 
 ![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/1608b603-f712-4b35-9e12-5c269ce2ae72)
+
+Testcase Коваленко:
+
+![image](https://github.com/TheZooMThe/TiMp_Fenris/assets/146261434/4e251960-8c6a-4d0a-b303-4901fa66f6ab)
 
 
 ### Спецификации и требования
